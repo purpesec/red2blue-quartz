@@ -2,7 +2,7 @@ import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
 /**
- * Red2Blue Learning — Quartz 4 (Monocromático Neutro Minimalista)
+ * Red2Blue Learning — Quartz 4 (Base neutra minimalista + acento verde salvia / ámbar)
  */
 const config: QuartzConfig = {
   configuration: {
@@ -30,10 +30,10 @@ const config: QuartzConfig = {
           gray: "#a8a29e",
           darkgray: "#3f3f46",
           dark: "#18181b",
-          secondary: "#18181b",
-          tertiary: "#71717a",
-          highlight: "rgba(24, 24, 27, 0.06)",
-          textHighlight: "#e7e5e4bb",
+          secondary: "#1f7a5c",
+          tertiary: "#b4692c",
+          highlight: "rgba(31, 122, 92, 0.08)",
+          textHighlight: "#fde68a77",
         },
         darkMode: {
           light: "#111111",
@@ -41,10 +41,10 @@ const config: QuartzConfig = {
           gray: "#737373",
           darkgray: "#d4d4d4",
           dark: "#f5f5f5",
-          secondary: "#f0f0f0",
-          tertiary: "#a3a3a3",
-          highlight: "rgba(255, 255, 255, 0.06)",
-          textHighlight: "#404040aa",
+          secondary: "#4cc397",
+          tertiary: "#dfa05f",
+          highlight: "rgba(76, 195, 151, 0.11)",
+          textHighlight: "#b4692c44",
         },
       },
     },

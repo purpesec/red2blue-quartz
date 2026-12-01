@@ -1,14 +1,11 @@
 @use "./base.scss";
 
-// Estética 100 % minimalista monocromática (sin barra de color ni adornos)
+// Base minimalista neutra con acento de color sobrio (verde salvia + ámbar cálido)
 
-// Subrayado sutil en enlaces de lectura para distinguirlos limpiamente sin depender de azul
 article a.internal,
 article a.external {
-  background-color: transparent;
-  padding: 0;
   text-decoration: underline;
-  text-decoration-color: var(--gray);
+  text-decoration-color: color-mix(in srgb, var(--secondary) 38%, transparent);
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
@@ -16,11 +13,10 @@ article a.external {
 
 article a.internal:hover,
 article a.external:hover {
-  color: var(--dark);
-  text-decoration-color: var(--dark);
+  color: var(--tertiary);
+  text-decoration-color: var(--tertiary);
 }
 
-// Tipografía sobria y limpia
 h1,
 h2,
 h3 {
@@ -36,14 +32,10 @@ code {
   font-variant-numeric: tabular-nums;
 }
 
-// Callouts neutros y tranquilos
 .callout {
   border-radius: 4px;
   border-width: 1px;
-  border-left-width: 2px;
-  --color: var(--darkgray);
-  --border: var(--lightgray);
-  --bg: var(--highlight);
+  border-left-width: 3px;
 }
 
 article img {
