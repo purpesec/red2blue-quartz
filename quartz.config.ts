@@ -2,7 +2,7 @@ import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
 /**
- * Red2Blue Learning — Quartz 4 (Base neutra minimalista + acento verde salvia / ámbar)
+ * Red2Blue Learning — Quartz 4 (Paleta 06 · Tinta & Cobre Mate)
  */
 const config: QuartzConfig = {
   configuration: {
@@ -25,26 +25,26 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#fafaf9",
-          lightgray: "#e7e5e4",
-          gray: "#a8a29e",
-          darkgray: "#3f3f46",
+          light: "#f8f8f8",
+          lightgray: "#e4e4e7",
+          gray: "#8f8f98",
+          darkgray: "#2b2b2f",
           dark: "#18181b",
-          secondary: "#1f7a5c",
-          tertiary: "#b4692c",
-          highlight: "rgba(31, 122, 92, 0.08)",
-          textHighlight: "#fde68a77",
+          secondary: "#8c5638",
+          tertiary: "#5b5b66",
+          highlight: "rgba(140, 86, 56, 0.08)",
+          textHighlight: "#e7d3c4aa",
         },
         darkMode: {
-          light: "#111111",
-          lightgray: "#262626",
-          gray: "#737373",
-          darkgray: "#d4d4d4",
-          dark: "#f5f5f5",
-          secondary: "#4cc397",
-          tertiary: "#dfa05f",
-          highlight: "rgba(76, 195, 151, 0.11)",
-          textHighlight: "#b4692c44",
+          light: "#111113",
+          lightgray: "#242428",
+          gray: "#7a7a85",
+          darkgray: "#d4d4d8",
+          dark: "#f4f4f5",
+          secondary: "#c48b69",
+          tertiary: "#9a9aa3",
+          highlight: "rgba(196, 139, 105, 0.11)",
+          textHighlight: "#8c563844",
         },
       },
     },
