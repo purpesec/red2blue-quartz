@@ -2,7 +2,7 @@ import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
 /**
- * Red2Blue Learning — Quartz 4 Configuration
+ * Red2Blue Learning — Quartz 4 (Monocromático Neutro Minimalista)
  */
 const config: QuartzConfig = {
   configuration: {
@@ -19,32 +19,32 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Space Grotesk",
+        header: "Inter",
         body: "Inter",
-        code: "Noto Sans Mono",
+        code: "IBM Plex Mono",
       },
       colors: {
         lightMode: {
-          light: "#f8f8f5",
-          lightgray: "#e4e6ec",
-          gray: "#9aa3b2",
-          darkgray: "#2d3340",
-          dark: "#131722",
-          secondary: "#1b6ec2",
-          tertiary: "#cf3455",
-          highlight: "rgba(27, 110, 194, 0.10)",
-          textHighlight: "#fde68a88",
+          light: "#fafaf9",
+          lightgray: "#e7e5e4",
+          gray: "#a8a29e",
+          darkgray: "#3f3f46",
+          dark: "#18181b",
+          secondary: "#18181b",
+          tertiary: "#71717a",
+          highlight: "rgba(24, 24, 27, 0.06)",
+          textHighlight: "#e7e5e4bb",
         },
         darkMode: {
-          light: "#0f131c",
-          lightgray: "#22293a",
-          gray: "#6e7a94",
-          darkgray: "#d2d9e6",
-          dark: "#f1f5fc",
-          secondary: "#65baf5",
-          tertiary: "#f0748e",
-          highlight: "rgba(101, 186, 245, 0.12)",
-          textHighlight: "#b3aa0255",
+          light: "#111111",
+          lightgray: "#262626",
+          gray: "#737373",
+          darkgray: "#d4d4d4",
+          dark: "#f5f5f5",
+          secondary: "#f0f0f0",
+          tertiary: "#a3a3a3",
+          highlight: "rgba(255, 255, 255, 0.06)",
+          textHighlight: "#404040aa",
         },
       },
     },

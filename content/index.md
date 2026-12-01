@@ -2,12 +2,7 @@
 title: "Red2Blue Learning"
 ---
 
-![Portada ilustrada: dos misiles rojos y azules enfrentados sobre un fondo oscuro](assets/banner.svg)
-
-**Red2Blue Learning** reúne las publicaciones de [Purpe Blog](https://purpesec.github.io/blog/) sobre ciberseguridad en español y las conecta como una ruta viva de aprendizaje: primero redes y Linux, después seguridad ofensiva, operaciones defensivas o análisis de malware, y finalmente writeups aplicados a máquinas de práctica.
-
-> [!tip] Cómo explorar este cuaderno
-> Usa el **explorador izquierdo** para seguir la ruta por orden, el **buscador (`Ctrl + K`)** para ir directo a cualquier comando o tema, y el **grafo interactivo** de la derecha para ver cómo se conectan todos los conceptos.
+Guías técnicas y writeups de ciberseguridad en español, ordenados como una ruta de aprendizaje.
 
 ## Ruta de aprendizaje
 
@@ -32,9 +27,9 @@ title: "Red2Blue Learning"
 - [[05-Writeups/unprotected-admin-functionality-portswigger|Unprotected admin functionality | PortSwigger]]
 - [[05-Writeups/anonymous-tryhackme|Anonymous | TryHackMe]]
 
-### 06 · [[06-Laboratorios/index|Laboratorios y binarios]]
+### 06 · [[06-Laboratorios/index|Laboratorios]]
 - [[06-Laboratorios/index|Salas vinculadas y binario de práctica demo_x86.exe]]
 
 ---
 
-El contenido se publica bajo licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Blog original intacto en [purpesec.github.io/blog](https://purpesec.github.io/blog/).
+Publicado bajo licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Blog original en [purpesec.github.io/blog](https://purpesec.github.io/blog/).
